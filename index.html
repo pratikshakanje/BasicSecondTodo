@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Basic student Todo</title>
+</head>
+<body>
+    <h3 class="text-center bg-primary text-white mt-3 p-2">Basic Student Todo</h3>
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-5 mb-3">
+                    <div class="card">
+                        <div class="card-body">
+                            <form id="todoForm">
+                                <div class="form-group">
+                                    <label for="formInput">Enter Student Name</label>
+                                    <input required type="text" class="form-control" id="formInput">
+                                </div>
+                                <button type="submit" id="addTodoBtn" class="btn btn-sm btn-block btn-primary">Add Student</button>
+                                <button type="button" id="updateTodoBtn" class="btn btn-sm btn-block btn-success d-none">Update Student</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <ul class="list-group" id="formList">
+                        <!-- <li class="list-group-item justify-content-between text-aling-center d-flex"><strong>JavaScript</strong>
+                        <div>
+                            <i class="fa-solid fa-pen-to-square fa-2x text-primary"></i>
+                            <i class="fa-solid fa-trash fa-2x text-danger"></i>
+                        </div>
+                        </li> -->
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    
+   
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>
